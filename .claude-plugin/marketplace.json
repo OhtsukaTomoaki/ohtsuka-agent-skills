@@ -1,0 +1,11 @@
+{
+  "name": "ohtsuka-agent-skills",
+  "owner": { "name": "ohtsuka" },
+  "plugins": [
+    {
+      "name": "ohtsuka-agent-skills",
+      "source": "./",
+      "description": "どのリポジトリでも使える個人用のスキル集"
+    }
+  ]
+}

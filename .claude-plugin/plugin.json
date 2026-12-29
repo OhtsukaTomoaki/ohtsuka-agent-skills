@@ -1,0 +1,6 @@
+{
+  "name": "ohtsuka-agent-skills",
+  "description": "どのリポジトリでも使える個人用のスキル集（技術文書・PR・レビュー・設計書・チケット計画・認証まわりのセキュリティ）",
+  "version": "0.1.0",
+  "author": { "name": "ohtsuka" }
+}
